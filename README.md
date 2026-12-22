@@ -37,3 +37,5 @@ This is a Machine Learning project that predicts house prices based on different
 
 ## Machine Learning Algorithm
 Linear Regression
+## Live Demo
+[Click here to use House Price Prediction App](https://house-price-prediction-kpvnssgsozzvqegwq4tasy.streamlit.app/)
